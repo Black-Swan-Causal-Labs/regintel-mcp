@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software if you use it in your research. Please also cite
+  the FDA docket and source documents analyzed. The MIT license covers the
+  server. The Explorer template is separately licensed under PolyForm
+  Noncommercial 1.0.0 (see
+  explorer/LICENSE).
+type: software
+title: "Docket Lens MCP Server"
+authors:
+  - family-names: "Diaz-Decaro"
+    given-names: "John"
+    affiliation: "Black Swan Causal Labs"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/Black-Swan-Causal-Labs/regintel-mcp"
+abstract: >-
+  Docket Lens (regintel-mcp) retrieves public FDA docket comments, attachments
+  and guidance documents from Regulations.gov through the Model Context
+  Protocol. The server extracts text and compares draft and final guidance for
+  human review. The MIT license applies to the server. The bundled Explorer
+  template is licensed separately under PolyForm Noncommercial
+  1.0.0.
+keywords:
+  - Docket Lens
+  - FDA
+  - regulatory science
+  - public comments
+  - Model Context Protocol
