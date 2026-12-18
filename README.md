@@ -1,5 +1,7 @@
 # regintel-mcp
 
+[![DOI: 10.5281/zenodo.25368568](https://zenodo.org/badge/DOI/10.5281/zenodo.25368568.svg)](https://doi.org/10.5281/zenodo.25368568)
+
 **Regulatory intelligence from FDA regulations.gov dockets:** who commented, what they asked for, and what changed between the draft and final guidance.
 
 Black Swan Causal Labs · [blackswancausallabs.com](https://blackswancausallabs.com)
